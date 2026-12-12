@@ -1,16 +1,16 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "3.1.2"
+ruby "3.4.4"
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem "rails", "~> 6.1.7", ">= 6.1.7.2"
+gem "rails", "~> 8.1.4", ">= 8.1.4.1"
 
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
 
 # Use Puma as the app server
-gem "puma", "~> 5.0"
+gem "puma", ">= 7.2.1"
 
 # Use SCSS for stylesheets
 gem "sass-rails", ">= 6"
@@ -62,15 +62,13 @@ group :test do
   # Adds support for Capybara system testing and selenium driver
   gem "capybara", ">= 3.26"
   gem "selenium-webdriver"
-  # Easy installation and use of web drivers to run system tests with browsers
-  gem "webdrivers"
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 
-gem "devise"
-gem "bootstrap"
+gem "devise", ">= 5.0.4"
+gem "bootstrap", "~> 5.2.3"
 # Use jquery as the JavaScript librar
 gem "jquery-rails"
 
@@ -80,6 +78,6 @@ gem "jquery-ui-rails"
 # Use Sass to process CSS
 gem "sassc-rails"
 gem "cloudinary"
-gem "devise_invitable", "~> 2.0.0"
+gem "devise_invitable", "~> 2.0.9"
 gem "inline_svg"
 gem "pony"
