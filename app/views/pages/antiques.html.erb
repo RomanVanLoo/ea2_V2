@@ -5,7 +5,7 @@
     <% @articles.each do |article| %>
       <%= link_to articles_path(id: article.id) do %>
         <div class="article-card">
-          <img src="<%= article.photos.first.url %>" class="card-img-top" style="object-fit: cover">
+          <img src="<%= article_thumbnail_url(article.photos.first) %>" class="card-img-top" style="object-fit: cover" loading="lazy">
         </div>
       <% end %>
     <% end %>

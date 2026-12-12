@@ -13,7 +13,7 @@
   <%= f.label "Upload Photo", class: "form-label" %><br>
   <%= f.file_field :photos, multiple: true %><br>
   <% @article.photos.each do |image| %>
-    <%= image_tag(image.url, class: "admin-article-image") %><br>
+    <%= image_tag(article_photo_url(image, width: 600), class: "admin-article-image") %><br>
   <% end %>
   <%= f.submit "Edit", class: "btn btn-primary" %>
 <% end %>
