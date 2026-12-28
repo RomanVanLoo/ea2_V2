@@ -236,8 +236,8 @@ GEM
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
-    rack-mini-profiler (2.3.4)
-      rack (>= 1.2.0)
+    rack-mini-profiler (5.0.2)
+      rack (>= 2.1.0)
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
@@ -370,7 +370,7 @@ DEPENDENCIES
   pry
   pry-rails
   puma (>= 7.2.1)
-  rack-mini-profiler (~> 2.0)
+  rack-mini-profiler (~> 5.0, >= 5.0.2)
   rails (~> 8.1.4, >= 8.1.4.1)
   sass-rails (>= 6)
   sassc-rails
